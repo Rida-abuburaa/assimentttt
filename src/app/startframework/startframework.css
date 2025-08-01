@@ -1,0 +1,12 @@
+.myonbg {
+    background-color: #1abc9c;
+
+}
+
+.beforr,
+.afterrr {
+    width: 95px;
+    height: 3px;
+    background-color: white;
+
+}

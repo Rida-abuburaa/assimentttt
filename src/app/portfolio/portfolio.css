@@ -1,0 +1,25 @@
+.myonbg h2 {
+    font-size: 50px;
+}
+
+.beforr,
+.afterrr {
+    width: 90px;
+    height: 4px;
+    background-color: black;
+}
+
+.myoni {
+    color: white;
+    font-size: 100px;
+    visibility: hidden;
+}
+
+.layout:hover {
+    background-color: #1abc9cab;
+
+}
+
+.layout:hover .myoni {
+    visibility: visible;
+}
